@@ -105,3 +105,21 @@ Multi-tenancy: [yes: how | no]
 Files created: [list of 6 files]
 Recommended execution order: agent_domain → agent_back → agent_front
 ✅ Bootstrap complete — agent system ready
+
+
+
+<!-- Tu comentario aquí 
+Cómo usarlo en cualquier proyecto nuevo
+Actúa como agent-bootstrap y ejecuta el proceso completo.
+O si está en .claude/agents/, Claude Code lo reconoce nativamente y puedes invocarlo con:
+/agent:agent-bootstrap
+
+Qué pasa cuando lo ejecutas en un proyecto nuevo
+
+Detecta tu stack leyendo package.json + CLAUDE.md + estructura de carpetas
+Infiere el dominio del proyecto (escolar, logístico, e-commerce, etc.)
+Genera los 4 agentes adaptados a ese proyecto específico
+Crea AGENTS.md + memory/MEMORY.md listos
+Te dice el orden en que correr los agentes
+
+-->
